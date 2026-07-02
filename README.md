@@ -16,7 +16,7 @@ The key ideas include:
 - **High-level Topological Graph (HTG)**: Captures global structure and region-level exploration states  
 - **Dual-level decision making**: Improves exploration efficiency and reduces backtracking in structured scenes  
 
-The system is implemented in ROS and integrates SLAM and navigation modules.
+The system is implemented in ROS on Ubuntu 20.04 and integrates SLAM and navigation modules.
 
 ---
 
