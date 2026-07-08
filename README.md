@@ -120,13 +120,13 @@ Chenghao Shi
 ## 🏛️ Affiliations
 
 School of Electronics and Information Engineering  
-Harbin Institute of Technology, Harbin, China  
+Harbin Institute of Technology (HIT), Harbin, China  
 
 School of Electronics and Information Engineering  
-Harbin Institute of Technology (Shenzhen), Shenzhen, China  
+Harbin Institute of Technology (HIT), Shenzhen, China  
 
 College of Intelligence Science and Technology  
-National University of Defense Technology, Changsha, China  
+National University of Defense Technology (NUDT), Changsha, China  
 
 ---
 
